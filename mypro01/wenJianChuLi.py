@@ -26,12 +26,12 @@
 import os
 
 
-path = r"D:\新建文件夹"
-list_files = os.walk(path,topdown=False)
-for root,dirs,files in list_files:
-    print(root)
-    print(dirs)
-    print(files)
+# path = r"D:\新建文件夹"
+# list_files = os.walk(path,topdown=False)
+# for root,dirs,files in list_files:
+#     print(root)
+#     print(dirs)
+#     print(files)
     # for name in files:
     #     print(os.path.join(root,name))
     # for name in dirs:
